@@ -1,0 +1,11 @@
+# PyTorch CPU-only version (much smaller download, ~184MB vs ~900MB)
+# Install with: pip install torch --index-url https://download.pytorch.org/whl/cpu
+# OR use: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+transformers>=4.40.0
+accelerate>=0.25.0
+sentencepiece>=0.1.99
+# bitsandbytes is GPU-only and not available for CPU; quantization will be disabled automatically
+# bitsandbytes>=0.41.0
+argparse
+
